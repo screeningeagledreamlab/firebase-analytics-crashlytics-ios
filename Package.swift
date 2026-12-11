@@ -75,93 +75,93 @@ let package = Package(
     ),
     .binaryTarget(
       name: "_FBLPromises",
-      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.2.0/_FBLPromises.xcframework.zip",
-      checksum: "4e515b8753d3e1abddbc40c19f949c4d2e299a3fe049a153ab1ebfda2d9db3d6"
+      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.3.0/_FBLPromises.xcframework.zip",
+      checksum: "28b345a5a42debceb8168209211e4ba309b4dbde08bf6994c1f8198eb5e9d894"
     ),
     .binaryTarget(
       name: "_FirebaseABTesting",
-      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.2.0/_FirebaseABTesting.xcframework.zip",
-      checksum: "78d016f2068992245a0c1a893d6758e0ade1340f438222d8065bd5d75033ff7b"
+      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.3.0/_FirebaseABTesting.xcframework.zip",
+      checksum: "b49755ce57f84a3001f08829d78c41f65f2f4883596614be556c0bf952d00f3e"
     ),
     .binaryTarget(
       name: "_FirebaseAnalytics",
-      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.2.0/_FirebaseAnalytics.xcframework.zip",
-      checksum: "1cab30b148c49c7ff81215487a292659df5202f20f5b824aae3cecc2de1d9436"
+      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.3.0/_FirebaseAnalytics.xcframework.zip",
+      checksum: "41a119dee2598c2c83fef0b1322f152bda2b9ae66a3911c8da933a5153f471da"
     ),
     .binaryTarget(
       name: "_FirebaseCore",
-      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.2.0/_FirebaseCore.xcframework.zip",
-      checksum: "b34eb27fe89f113ee54083c0a40f1954c535eb79cb621a8f418b78ddc9e0674f"
+      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.3.0/_FirebaseCore.xcframework.zip",
+      checksum: "cb9896845b51f71a257652a6780193bd002a0dd1ab2350b3086c6f9de8c9a248"
     ),
     .binaryTarget(
       name: "_FirebaseCoreExtension",
-      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.2.0/_FirebaseCoreExtension.xcframework.zip",
-      checksum: "d3368c4cd20fdd967344e3ff08af956d86990ea3cca70d29286acfbbbc8ff721"
+      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.3.0/_FirebaseCoreExtension.xcframework.zip",
+      checksum: "869084f175581cbc63b2788c18cf90169b6596bd6ceb8a0136a78175a3ca346e"
     ),
     .binaryTarget(
       name: "_FirebaseCoreInternal",
-      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.2.0/_FirebaseCoreInternal.xcframework.zip",
-      checksum: "693ee10a75b6c2f910fc276d9fee678fac2e5a99432a949660570f8eafd05957"
+      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.3.0/_FirebaseCoreInternal.xcframework.zip",
+      checksum: "7364c6e52fc0f4028ed8942608e8feb71f109b545369970cdcb3496c25fb54f2"
     ),
     .binaryTarget(
       name: "_FirebaseCrashlytics",
-      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.2.0/_FirebaseCrashlytics.xcframework.zip",
-      checksum: "b63cb02e83014ab7f57cbd85aa5380ae670c9b0b48148dd6b16e5a119f20db3e"
+      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.3.0/_FirebaseCrashlytics.xcframework.zip",
+      checksum: "e5c655e8cecdb6f1c78822262e191aad5fa26f1fd04abcdcd9608e0674456a6d"
     ),
     .binaryTarget(
       name: "_FirebaseInstallations",
-      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.2.0/_FirebaseInstallations.xcframework.zip",
-      checksum: "2657b64629537c7cc054f6d12eff7b832c73fb4f81310ba9e99990d501e59790"
+      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.3.0/_FirebaseInstallations.xcframework.zip",
+      checksum: "30c563df3f59c292b4eccb095c8d1313120964610d1e34586ecf344e89f271b3"
     ),
     .binaryTarget(
       name: "_FirebaseRemoteConfig",
-      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.2.0/_FirebaseRemoteConfig.xcframework.zip",
-      checksum: "dde512047feb16d9eda6fc8c6f2b470c8e5d181892cfb2b7ace190a64998aafa"
+      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.3.0/_FirebaseRemoteConfig.xcframework.zip",
+      checksum: "c3875fc58ba2e79f0dc53f6df1441d520e36ad49af1de60d4079b98d5cc20683"
     ),
     .binaryTarget(
       name: "_FirebaseRemoteConfigInterop",
-      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.2.0/_FirebaseRemoteConfigInterop.xcframework.zip",
-      checksum: "1e7437cca1b402a9399077e0b0adc7aa6e48183c3275dc2a435e1a9df310c930"
+      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.3.0/_FirebaseRemoteConfigInterop.xcframework.zip",
+      checksum: "e04d48e30a65a9bf2168c7668b7e7654d454cf04f074eeb5af1488701fbb5ea1"
     ),
     .binaryTarget(
       name: "_FirebaseSessions",
-      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.2.0/_FirebaseSessions.xcframework.zip",
-      checksum: "0f7e953fc22b614c9cfce3da14f0f18a367b170ffc21390eb8951cd5d04bc805"
+      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.3.0/_FirebaseSessions.xcframework.zip",
+      checksum: "b7bb8c43d72a6d3907b6e30ff677ee68335a46dd07821bab25a9ae70861877c7"
     ),
     .binaryTarget(
       name: "_FirebaseSharedSwift",
-      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.2.0/_FirebaseSharedSwift.xcframework.zip",
-      checksum: "fcbf06f2d4492e280cc366ef304db895f41a651d51a5fb9ce7b1002662aa84e4"
+      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.3.0/_FirebaseSharedSwift.xcframework.zip",
+      checksum: "0cfd9f07c8ea1e7f2fac8811bf3fbc96e7d3c027e664ac3473001ec59b1602bd"
     ),
     .binaryTarget(
       name: "_GoogleAdsOnDeviceConversion",
-      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.2.0/_GoogleAdsOnDeviceConversion.xcframework.zip",
-      checksum: "fd8b7fc1525bcf19c1894b844afdfe4dba236195fd2dd0417764d1ae088eb1e9"
+      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.3.0/_GoogleAdsOnDeviceConversion.xcframework.zip",
+      checksum: "8b9583f1fa4d8ddf0efb4af7d11af7cdae3f9d96043a59714c2035f05d432be0"
     ),
     .binaryTarget(
       name: "_GoogleAppMeasurement",
-      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.2.0/_GoogleAppMeasurement.xcframework.zip",
-      checksum: "238a2c884b8d94f1ca4b2a3867e84d20f62806856296c5a92c2cc81b927d7f73"
+      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.3.0/_GoogleAppMeasurement.xcframework.zip",
+      checksum: "a43451b06e96aa32bb2e2b8c3403b8f462957f80a988cae70c0d0b876e371a7e"
     ),
     .binaryTarget(
       name: "_GoogleAppMeasurementIdentitySupport",
-      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.2.0/_GoogleAppMeasurementIdentitySupport.xcframework.zip",
-      checksum: "320944cdf50a40e3b26792ed4cac79e6653edc0e13c5be5573e015c93bc0cf1c"
+      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.3.0/_GoogleAppMeasurementIdentitySupport.xcframework.zip",
+      checksum: "5adf5efdb221bdbf09126fb593206628d68904d653a39bb36d133e3e438642fb"
     ),
     .binaryTarget(
       name: "_GoogleDataTransport",
-      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.2.0/_GoogleDataTransport.xcframework.zip",
-      checksum: "83a542c5f8271bf73c6875821787c71a622ac96a1ff46c092e88d8bbeb4dac7e"
+      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.3.0/_GoogleDataTransport.xcframework.zip",
+      checksum: "8219a02bf80ec0e3c10a034cf404e1557fffd91e733e3215dd28a6c54dea047b"
     ),
     .binaryTarget(
       name: "_GoogleUtilities",
-      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.2.0/_GoogleUtilities.xcframework.zip",
-      checksum: "ed4d4bec208115d6ed77b9d7b654bac2e3cbafc52110a8326c050fb86ba6d72f"
+      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.3.0/_GoogleUtilities.xcframework.zip",
+      checksum: "a4a1fe8972b859da70381d747ca7ab6da533936408e7456a1a94926564891691"
     ),
     .binaryTarget(
       name: "_nanopb",
-      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.2.0/_nanopb.xcframework.zip",
-      checksum: "8cd8fee18812cfb0bb08f5d1304931c26b41f24f4356142439f9d96833d8f671"
+      url: "https://github.com/screeningeagledreamlab/firebase-analytics-crashlytics-ios/releases/download/13.3.0/_nanopb.xcframework.zip",
+      checksum: "46c42edf14a7eff2ad2e432fd45cfe4d72a11b496c3f8dd0d82f5c7453e8f7b4"
     )
   ]
 )
