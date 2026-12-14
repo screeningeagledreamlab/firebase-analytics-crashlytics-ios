@@ -3,7 +3,7 @@ name: Publish Release
 on:
   workflow_dispatch:
   schedule:
-    - cron: '* 0 * * *' # Every day at 0 hour
+    - cron: '37 4 * * *' # Daily at 04:37 UTC: off the hour and outside US/EU work hours, when macOS runners are less busy
 
 jobs:
   build:
